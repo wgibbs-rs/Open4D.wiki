@@ -1,1 +1,1 @@
-Open4D is the first open-source higher-dimensional physics library. It supports translational physics, rotational physics, and slicing. 
+Open4D is the first open-source higher-dimensional physics library. Currently, this library is in development, and does not support most physics-based features. To contribute, you can find more information in our README.md article.
